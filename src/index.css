@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gradient-to-br from-blue-100 via-teal-100 to-emerald-100;
+}

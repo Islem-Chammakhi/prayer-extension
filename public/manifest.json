@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "رفيق الصلاة-Rafiq Al-Salat",
+  "description": "Get prayer times, notifications, and reminders before each prayer.",
+  "version": "1.0",
+  "permissions": ["notifications", "storage", "alarms", "offscreen"],
+  "host_permissions": ["https://api.aladhan.com/*"],
+  "background": {
+    "service_worker": "./background.js"
+  },
+  "offscreen_pages": ["offscreen.html"],
+  "action": {
+    "default_popup": "./index.html",
+    "default_icon": {
+      "16": "./images/16.png",
+      "24": "./images/24.png",
+      "32": "./images/32.png",
+      "128": "./images/128.png"
+    },
+    "default_title": "رفيق الصلاة-Rafiq Al-Salat"
+  },
+  "icons": {
+    "16": "images/16.png",
+    "48": "images/48.png",
+    "128": "images/128.png"
+  }
+}
